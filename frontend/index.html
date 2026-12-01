@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5fb">
+  <meta name="description" content="An educational student wellness reflection using your self-reported daily habits and an existing machine-learning model.">
+  <title>Mansik Santulan — A moment to check in</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="Mansik Santulan home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 26S5 20.3 5 12.4a6.1 6.1 0 0 1 11-3.7 6.1 6.1 0 0 1 11 3.7C27 20.3 16 26 16 26Z"/><path d="M9 16h4l2-4 3.5 8 2-4H25"/></svg></span>
+        <span><strong>Mansik</strong><small>SANTULAN</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#how-it-works">How it works</a><a href="#assessment">Assessment</a>
+      </nav>
+      <a class="nav-cta" href="#assessment">Begin reflection <span aria-hidden="true">↗</span></a>
+      <details class="mobile-nav"><summary aria-label="Open navigation"><span></span><span></span></summary><nav aria-label="Mobile navigation"><a href="#about">About</a><a href="#how-it-works">How it works</a><a href="#assessment">Assessment</a></nav></details>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A gentle check-in for student life</p>
+        <h1>Make space for<br><em>your wellbeing.</em></h1>
+        <p class="hero-text">A thoughtful pause to explore how your everyday rhythms fit together. Share a few details, then review an educational model estimate based on your responses.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#assessment">Begin your reflection <span aria-hidden="true">→</span></a><a class="text-link" href="#about">Get to know the project <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>Private by design <b>·</b> Your answers are processed for this result and aren’t saved by this app.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a calm landscape and reflection card" role="img">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="plant plant-left"><i></i><i></i><i></i><b></b></div><div class="plant plant-right"><i></i><i></i><i></i><b></b></div>
+        <div class="floating-card"><div class="card-top"><span class="tiny-mark">✳</span><span>YOUR MOMENT</span><span class="card-menu">···</span></div><div class="card-wave"><svg viewBox="0 0 280 86" preserveAspectRatio="none" aria-hidden="true"><path class="wave-fill" d="M0 64 C28 57 33 30 65 36 S104 73 136 53 171 20 201 39 237 62 280 19V86H0Z"/><path class="wave-line" d="M0 64 C28 57 33 30 65 36 S104 73 136 53 171 20 201 39 237 62 280 19"/></svg></div><div class="card-bottom"><span><b>Pause</b><small>Reflect at your own pace</small></span><span class="card-arrow">↗</span></div></div>
+        <span class="art-caption">A little room to reflect</span>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Project details"><div><span>01</span><p>Self-reported<br><b>daily rhythms</b></p></div><div><span>02</span><p>Existing model<br><b>estimate only</b></p></div><div><span>03</span><p>Educational<br><b>not diagnostic</b></p></div></section>
+
+    <section class="intro-section section-shell" id="about">
+      <div class="section-kicker">A NOTE ON THE PROJECT <span></span></div>
+      <div class="intro-grid"><h2>Wellbeing is personal.<br><em>This is a place to pause.</em></h2><div><p>Mansik Santulan Score is an educational student project exploring how reported lifestyle and social-media habits relate to a model-generated score.</p><p>It uses the project’s existing trained model and questionnaire. The result is a limited estimate from those inputs—not a measure of your worth, a clinical assessment, or a complete picture of wellbeing.</p><a class="inline-link" href="#assessment">Explore the reflection <span aria-hidden="true">→</span></a></div></div>
+    </section>
+
+    <section class="steps-section" id="how-it-works"><div class="section-shell"><div class="section-kicker">A SIMPLE THREE-STEP FLOW <span></span></div><h2 class="section-title">A little clarity, at your pace.</h2><div class="steps-grid">
+      <article class="step-card"><span class="step-number">01</span><div class="step-icon lavender" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="7" y="5" width="18" height="22" rx="3"/><path d="M12 12h8M12 17h8M12 22h4"/></svg></div><h3>Share your rhythms</h3><p>Answer a short set of questions about study, sleep, movement, stress and social-media use.</p></article>
+      <article class="step-card"><span class="step-number">02</span><div class="step-icon blue" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 23 12 16l5 4 10-12"/><path d="M20 8h7v7"/></svg></div><h3>See the estimate</h3><p>Your responses are sent to the supplied model, which returns its estimated score on a 0–10 scale.</p></article>
+      <article class="step-card"><span class="step-number">03</span><div class="step-icon peach" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 26s-10-5.2-10-12.4a5.5 5.5 0 0 1 10-3.3 5.5 5.5 0 0 1 10 3.3C26 20.8 16 26 16 26Z"/></svg></div><h3>Take what’s useful</h3><p>Use the result as a conversation starter for reflection. It does not provide advice or tell you what to do.</p></article>
+    </div></div></section>
+
+    <section class="assessment-section section-shell" id="assessment">
+      <div class="assessment-heading"><div><div class="section-kicker">YOUR REFLECTION <span></span></div><h2>Start with today.</h2><p>There are no right answers. Share what feels accurate for you.</p></div><div class="time-pill"><span>◷</span> About 2 minutes</div></div>
+      <div class="assessment-layout">
+        <section class="form-panel" aria-labelledby="form-title">
+          <div class="form-top"><div><span class="form-overline">THE QUESTIONNAIRE</span><h3 id="form-title">A few details about your day</h3></div><span class="step-count" id="completion-count">0 of 12</span></div>
+          <div class="progress-track" role="progressbar" aria-label="Questionnaire completion" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0"><span id="progress-fill"></span></div>
+          <form id="predict-form" novalidate>
+            <fieldset class="group"><legend><span>01</span> A little about you</legend><div class="field-grid three-col">
+              <div class="field"><label for="age">Age</label><input type="number" id="age" name="age" min="10" max="100" step="1" required placeholder="e.g. 21"><span class="hint">10–100 years</span><span class="error-msg" data-for="age"></span></div>
+              <div class="field"><label for="gender">Gender</label><select id="gender" name="gender" required><option value="" disabled selected hidden>Select one</option><option>Male</option><option>Female</option></select><span class="error-msg" data-for="gender"></span></div>
+              <div class="field"><label for="country">Country</label><input type="text" id="country" name="country" list="country-list" required placeholder="e.g. India" autocomplete="country-name"><datalist id="country-list"><option value="India"><option value="USA"><option value="Canada"><option value="Australia"><option value="UK"><option value="Germany"><option value="Mexico"><option value="Turkey"><option value="France"></datalist><span class="hint">If yours isn’t listed, type it in.</span><span class="error-msg" data-for="country"></span></div>
+            </div></fieldset>
+            <fieldset class="group"><legend><span>02</span> Study &amp; social media</legend><div class="field-grid two-col">
+              <div class="field"><label for="academic_level">Academic level</label><select id="academic_level" name="academic_level" required><option value="" disabled selected hidden>Select one</option><option>High School</option><option>Undergraduate</option><option>Graduate</option></select><span class="error-msg" data-for="academic_level"></span></div>
+              <div class="field"><label for="most_used_platform">Most-used platform</label><select id="most_used_platform" name="most_used_platform" required><option value="" disabled selected hidden>Select one</option><option>Facebook</option><option>LinkedIn</option><option>Instagram</option><option>Snapchat</option><option>Twitter</option><option>YouTube</option><option>TikTok</option><option>LINE</option><option>KakaoTalk</option><option>VKontakte</option><option>WhatsApp</option><option>WeChat</option></select><span class="error-msg" data-for="most_used_platform"></span></div>
+              <div class="field"><label for="purpose_of_use">Main reason you use it</label><select id="purpose_of_use" name="purpose_of_use" required><option value="" disabled selected hidden>Select one</option><option>Networking</option><option>Education</option><option>Entertainment</option><option>News</option></select><span class="error-msg" data-for="purpose_of_use"></span></div>
+              <div class="field"><label for="avg_daily_usage_hours">Average daily social-media use</label><div class="unit-input"><input type="number" id="avg_daily_usage_hours" name="avg_daily_usage_hours" min="0" max="24" step="0.1" required placeholder="0.0"><span>hours</span></div><span class="error-msg" data-for="avg_daily_usage_hours"></span></div>
+              <div class="field"><label for="daily_unlocks">Daily phone unlocks</label><input type="number" id="daily_unlocks" name="daily_unlocks" min="0" max="10000" step="1" required placeholder="e.g. 60"><span class="error-msg" data-for="daily_unlocks"></span></div>
+            </div></fieldset>
+            <fieldset class="group"><legend><span>03</span> Everyday wellbeing</legend><div class="field-grid three-col">
+              <div class="field"><label for="study_hours">Study time / day</label><div class="unit-input"><input type="number" id="study_hours" name="study_hours" min="0" max="24" step="0.1" required placeholder="0.0"><span>hours</span></div><span class="error-msg" data-for="study_hours"></span></div>
+              <div class="field"><label for="physical_activity_hours">Physical activity / day</label><div class="unit-input"><input type="number" id="physical_activity_hours" name="physical_activity_hours" min="0" max="24" step="0.1" required placeholder="0.0"><span>hours</span></div><span class="error-msg" data-for="physical_activity_hours"></span></div>
+              <div class="field"><label for="sleep_hours_per_night">Sleep / night</label><div class="unit-input"><input type="number" id="sleep_hours_per_night" name="sleep_hours_per_night" min="0" max="24" step="0.1" required placeholder="0.0"><span>hours</span></div><span class="error-msg" data-for="sleep_hours_per_night"></span></div>
+              <div class="field field-span"><span class="field-label">Your perceived stress level</span><div class="segmented" id="stress_level_group" role="group" aria-label="Perceived stress level"><button type="button" class="seg-btn" data-value="Low" aria-pressed="false">Low</button><button type="button" class="seg-btn" data-value="Medium" aria-pressed="false">Medium</button><button type="button" class="seg-btn" data-value="High" aria-pressed="false">High</button><button type="button" class="seg-btn" data-value="Very High" aria-pressed="false">Very high</button></div><input type="hidden" id="stress_level" name="stress_level"><span class="error-msg" data-for="stress_level"></span></div>
+            </div></fieldset>
+            <div class="form-actions"><p><span aria-hidden="true">♧</span> Your responses aren’t stored by this app.</p><button type="submit" class="button button-primary submit-btn" id="submit-btn"><span class="btn-label">View my estimate</span><span class="btn-spinner" aria-hidden="true"></span><span aria-hidden="true">→</span></button></div>
+          </form>
+        </section>
+
+        <aside class="result-panel" aria-live="polite" aria-atomic="true">
+          <div class="result-topline"><span class="result-symbol" aria-hidden="true">✳</span><span>YOUR REFLECTION</span><span class="result-menu" aria-hidden="true">···</span></div>
+          <div class="result-inner" id="result-inner">
+            <div class="state state-idle" id="state-idle"><div class="idle-art" aria-hidden="true"><svg viewBox="0 0 180 145"><circle cx="90" cy="67" r="45"/><path d="M32 120c11-24 25-36 58-36s47 12 58 36"/><path d="M56 68c0 9 7 16 16 16m52-16c0 9-7 16-16 16"/><path d="M72 70c4 4 8 4 12 0m12 0c4 4 8 4 12 0"/></svg></div><p class="idle-label">Your result will meet you here.</p><p class="idle-copy">Complete the questions to receive an estimate from the project’s existing model.</p><div class="idle-scale"><span>0</span><i></i><i></i><i></i><i></i><i></i><span>10</span></div><span class="scale-caption">MODEL SCORE SCALE</span></div>
+            <div class="state state-loading" id="state-loading" hidden><div class="loading-orbit"><span></span></div><p class="loading-label">Preparing your estimate</p><p class="loading-copy">Your answers are being processed by the model.</p></div>
+            <div class="state state-result" id="state-result" hidden><div class="score-ring" id="score-ring"><div class="score-ring-inner"><span class="score-number" id="score-number">0.00</span><span class="score-max">out of 10</span></div></div><p class="score-label">Model-estimated score</p><p class="score-context" id="score-context">This score reflects the model’s output for the responses you shared. It is not a diagnosis or a complete measure of wellbeing.</p><div class="result-divider"></div><p class="result-note">Take a breath. A number can’t capture all of you.</p><button type="button" class="reset-btn" id="reset-btn">Reflect again <span aria-hidden="true">↗</span></button></div>
+            <div class="state state-error" id="state-error" hidden><div class="error-icon" aria-hidden="true">!</div><p class="error-label" id="error-label">We couldn’t create your estimate</p><p class="error-copy" id="error-copy"></p><button type="button" class="reset-btn" id="error-retry-btn">Try again</button></div>
+          </div>
+          <div class="result-foot"><span class="lock-icon" aria-hidden="true">⌑</span> Educational reflection only · Not medical advice</div>
+        </aside>
+      </div>
+      <p class="assessment-disclaimer">This tool uses a machine-learning model trained on the dataset supplied with this project. Model outputs can be inaccurate and do not indicate a clinical condition. If you’re concerned about your wellbeing, consider speaking with a trusted person or qualified professional.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 26S5 20.3 5 12.4a6.1 6.1 0 0 1 11-3.7 6.1 6.1 0 0 1 11 3.7C27 20.3 16 26 16 26Z"/><path d="M9 16h4l2-4 3.5 8 2-4H25"/></svg></span><span><strong>Mansik</strong><small>SANTULAN</small></span></a><p>An educational project for self-reflection.<br>Made with care for the many things that make us human.</p><a href="#home" class="back-top">Back to top ↑</a></div><div class="footer-bottom"><span>© Mansik Santulan Score</span><span>Not a clinical assessment or a substitute for professional care.</span></div></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
